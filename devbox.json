@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/main/.schema/devbox.schema.json",
+  "packages": [
+    "ripgrep@13.0.0",
+    "jq@1.6"
+  ],
+  "shell": {
+    "init_hook": [],
+    "scripts": {}
+  }
+}
