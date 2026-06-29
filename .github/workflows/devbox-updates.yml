@@ -1,0 +1,23 @@
+name: Devbox Updates
+
+on:
+  schedule:
+    - cron: "0 8 * * 1" # every Monday at 08:00 UTC
+  workflow_dispatch:
+
+jobs:
+  update:
+    name: Update devbox packages
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: andoniaf/dependabot-devbox@v0
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          group-updates: "true"
