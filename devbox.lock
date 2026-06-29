@@ -133,51 +133,51 @@
         }
       }
     },
-    "ripgrep@13.0.0": {
-      "last_modified": "2023-11-17T14:14:56Z",
-      "resolved": "github:NixOS/nixpkgs/a71323f68d4377d12c04a5410e214495ec598d4c#ripgrep",
+    "ripgrep@15.1.0": {
+      "last_modified": "2026-06-13T05:27:44Z",
+      "resolved": "github:NixOS/nixpkgs/5a722a7155bfc9fbe657f28d26b71860d95324bc#ripgrep",
       "source": "devbox-search",
-      "version": "13.0.0",
+      "version": "15.1.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/nmfrs3i9l1n9nqa68bm127jzfkakff8y-ripgrep-13.0.0",
+              "path": "/nix/store/1ghai27rqjsa3avyz895yv2hskpslz5d-ripgrep-15.1.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/nmfrs3i9l1n9nqa68bm127jzfkakff8y-ripgrep-13.0.0"
+          "store_path": "/nix/store/1ghai27rqjsa3avyz895yv2hskpslz5d-ripgrep-15.1.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8s9d3zw64mhjq811bph6alj25hc76y7h-ripgrep-13.0.0",
+              "path": "/nix/store/q8diaci9n2w99wa4c5vvh599a1bqckr1-ripgrep-15.1.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8s9d3zw64mhjq811bph6alj25hc76y7h-ripgrep-13.0.0"
+          "store_path": "/nix/store/q8diaci9n2w99wa4c5vvh599a1bqckr1-ripgrep-15.1.0"
         },
         "x86_64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gqkd6aak4ng5w0wpbw0xaz80pajjjyfq-ripgrep-13.0.0",
+              "path": "/nix/store/awcw6xygd9qb53glxyrf58yc4vx0aq6s-ripgrep-15.1.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gqkd6aak4ng5w0wpbw0xaz80pajjjyfq-ripgrep-13.0.0"
+          "store_path": "/nix/store/awcw6xygd9qb53glxyrf58yc4vx0aq6s-ripgrep-15.1.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/p1fc49ylzyma0x7vjx4x8k84xaldzw18-ripgrep-13.0.0",
+              "path": "/nix/store/gxcm97c2a4sdnnabigp8mns7y1g5llnd-ripgrep-15.1.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/p1fc49ylzyma0x7vjx4x8k84xaldzw18-ripgrep-13.0.0"
+          "store_path": "/nix/store/gxcm97c2a4sdnnabigp8mns7y1g5llnd-ripgrep-15.1.0"
         }
       }
     }
