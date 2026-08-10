@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/main/.schema/devbox.schema.json",
   "packages": [
-    "ripgrep@13.0.0",
+    "ripgrep@15.2.0",
     "jq@1.6"
   ],
   "shell": {
